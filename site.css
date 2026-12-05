@@ -118,6 +118,7 @@ footer .brand img{border-color:#fff}
 .flag .cloth img{width:28px;height:28px;border-radius:7px;display:block}
 .flag .tag{position:absolute;left:-2px;top:2px;transform:translateX(-50%);white-space:nowrap;background:#fff;color:var(--ink);border:2px solid var(--ink);font:600 .78rem/1 var(--body);padding:4px 7px;margin-left:2px}
 .flag-soon .cloth{background:#fff;color:var(--blue);border-style:dashed}
+.flag.tag-up .tag{top:auto;bottom:64px;left:27px}
 .flag[aria-pressed=true] .tag{background:var(--ink);color:#fff}
 .flag:hover .cloth,.flag:focus-visible .cloth{transform:translateY(-3px)}
 @keyframes wave{0%,100%{transform:skewY(0)}50%{transform:skewY(-4deg)}}

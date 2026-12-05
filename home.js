@@ -18,6 +18,10 @@
     flags.appendChild(b);
   }
 
+  // two flags close together: the lower one shows its name above its flag so the names never overlap
+  const fl = [...flags.children].map(f => ({ f, x: parseFloat(f.style.left), y: parseFloat(f.style.top) })).sort((a, b) => a.y - b.y);
+  fl.forEach((a, i) => fl.slice(0, i).forEach(b => { if (Math.abs(a.x - b.x) < 13 && a.y - b.y < 14) a.f.classList.add('tag-up'); }));
+
   let cur = -1;
   function pick(k, scroll) {
     cur = k; const r = M.regs[k], a = r.app && M.APPS[r.app];
