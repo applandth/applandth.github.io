@@ -17,8 +17,6 @@
       desc: 'สร้าง QR Code ใส่โลโก้ รวมและแปลง PDF ใส่ลายน้ำเอกสาร และกระดาษโน้ตพิมพ์ได้ ทำงานในเบราว์เซอร์ ไม่ต้องสมัคร', tags: ['เว็บ', 'ไม่เก็บข้อมูล'] },
     encoder: { name: 'Pokker Card Encoder', sub: 'เครื่องมือสร้างการ์ด', icon: 'img/encoder.png', color: '#7A4FD8', href: 'https://github.com/applandth/POKKER---import-card', cta: 'ดาวน์โหลดเครื่องมือ',
       desc: 'สร้างการ์ด Pokker เองจาก Excel หรือ JSON แล้วออกเป็นรูปพร้อมใช้', tags: ['Windows .exe'] },
-    aihub: { name: 'AI Usage Hub', sub: 'ดูโควตา AI', icon: 'img/aihub.png', color: '#0E8A9A', href: 'https://github.com/applandth/AI-Usage-Hub', cta: 'ดูวิธีติดตั้ง',
-      desc: 'ดูโควตาการใช้ AI กว่า 39 บริการ (Claude, ChatGPT, Gemini ฯลฯ) ในถาดไอคอนของ Windows', tags: ['Windows'] },
   };
   // biome → land name; app → which land it rules (set in LAND_OF below once the regions are known)
   const BIOME_NAME = { paddy: 'ทุ่งนาต้นน้ำ', meadow: 'ทุ่งดอกไม้', hills: 'เนินเขาหมู่บ้าน', mountain: 'เทือกเขาหิน', forest: 'ป่าใหญ่', savanna: 'ทุ่งหญ้าสะวันนา',
@@ -104,7 +102,7 @@
   const plan = new Map();
   [['pine', null], ['snow', null], ['mountain', 'opentool']].forEach(([b, a], i) => plan.set(north[i].k, { biome: b, app: a }));
   [['swamp', null], ['forest', 'encoder'], ['paddy', 'puna'], ['meadow', 'pokker'], ['hills', 'dubthai'], ['volcano', null]].forEach(([b, a], i) => plan.set(mid[i].k, { biome: b, app: a }));
-  [['jungle', 'soon'], ['savanna', 'aihub'], ['desert', null]].forEach(([b, a], i) => plan.set(south[i].k, { biome: b, app: a }));
+  [['jungle', 'soon'], ['savanna', null], ['desert', null]].forEach(([b, a], i) => plan.set(south[i].k, { biome: b, app: a }));
   regs.forEach(r => Object.assign(r, plan.get(r.k), { name: BIOME_NAME[plan.get(r.k).biome] }));
   // a flag too close to another app's flag moves to the deepest spot of its land that is clear of it
   { const app = regs.filter(r => r.app).sort((a, b) => b.n - a.n), hx = r => r.heart % W, hy = r => (r.heart / W) | 0;
@@ -224,7 +222,7 @@
     for (const r of regs) { const hx = r.heart % W, hy = (r.heart / W) | 0, X = hx * 2, Y = hy * 2;
       if (r.biome === 'volcano') items.push(['cone', X + 26, Y + 6]);
       if (r.app && r.app !== 'soon') { const home = { paddy: 'hut', meadow: 'tent', forest: 'hut', savanna: 'hut' }[r.biome] || 'house';
-        items.push([home, X - 30, Y - 4], [home, X + 32, Y - 2]); if (r.app === 'aihub') items.push(['tower', X + 44, Y - 4]); }
+        items.push([home, X - 30, Y - 4], [home, X + 32, Y - 2]); }
       if (r.app === 'soon') items.push(['crane', X + 30, Y - 2]);
       if (!r.app) items.push(['sign', X, Y + 2]); }
     for (let k = 0; k < 70; k++) { const x = Math.floor(R() * W), y = Math.floor(R() * H); const i = idx(x, y); if (!land[i] && seaDist[i] > 4 && y > 4) items.push([k % 14 === 0 ? 'boat' : 'wave', x * 2, y * 2]); }

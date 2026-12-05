@@ -14,7 +14,7 @@
     const b = document.createElement('button'); b.type = 'button'; b.className = 'flag' + (r.app === 'soon' ? ' flag-soon' : ''); b.dataset.k = r.k;
     b.style.left = x + '%'; b.style.top = y + '%';
     if (a) { b.style.setProperty('--c', a.color); b.innerHTML = `<span class="cloth"><img src="${esc(a.icon)}" alt=""></span><span class="pole"></span><span class="tag">${esc(a.name)}</span>`; b.setAttribute('aria-label', `${a.name}: ${a.sub}`); }
-    else { b.innerHTML = '<span class="cloth">?</span><span class="pole"></span><span class="tag">เมืองที่ 3</span>'; b.setAttribute('aria-label', 'เมืองที่ 3 กำลังสร้าง'); }
+    else { b.innerHTML = '<span class="cloth">?</span><span class="pole"></span><span class="tag">เมืองใหม่</span>'; b.setAttribute('aria-label', 'เมืองใหม่ กำลังสร้าง'); }
     flags.appendChild(b);
   }
 
@@ -32,7 +32,7 @@
       <p class="land">🚩 ${esc(r.name)}</p><h2>${esc(a.name)} <span>${esc(a.sub)}</span></h2><p>${esc(a.desc)}</p>
       <ul class="tags">${a.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul><a class="btn" href="${esc(a.href)}">${esc(a.cta)}</a></div></div>`;
     else if (r.app === 'soon') info.innerHTML = `<div class="info-in soonbox"><div class="fog" aria-hidden="true">?</div><div>
-      <p class="land">🏗️ ${esc(r.name)}</p><h2>เมืองที่ 3 <span>กำลังสร้าง</span></h2><p>ยังบอกไม่ได้ว่าคืออะไร 🤫 ติดตามความคืบหน้าได้ที่เพจ Appland.TH</p>
+      <p class="land">🏗️ ${esc(r.name)}</p><h2>เมืองใหม่ <span>กำลังสร้าง</span></h2><p>ยังบอกไม่ได้ว่าคืออะไร 🤫 ติดตามความคืบหน้าได้ที่เพจ Appland.TH</p>
       <a class="btn" href="https://www.facebook.com/appland.th">ติดตามเพจ</a></div></div>`;
     else info.innerHTML = `<div class="info-in emptybox"><div class="fog" aria-hidden="true">🪧</div><div>
       <p class="land">ดินแดนว่าง</p><h2>${esc(r.name)}</h2><p>ยังไม่มีแอปมาปักธง ถ้าอยากได้แอปอะไร ทักมาเล่าไอเดียได้ แอปของคุณอาจได้ปักธงที่นี่</p>
