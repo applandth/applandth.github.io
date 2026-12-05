@@ -48,13 +48,11 @@
   mapEl.addEventListener('pointerleave', () => { hov = -1; pick(cur, false); });
 
   // the app cards under the map
-  const list = Object.entries(M.APPS).map(([id, a]) => ({ id, a, r: M.regs.find(r => r.app === id) }));
-  $('applist').innerHTML = list.map(({ id, a, r }) => `<article class="app" style="--c:${a.color}">
+  const list = Object.entries(M.APPS).map(([id, a]) => ({ id, a }));
+  $('applist').innerHTML = list.map(({ a }) => `<article class="app" style="--c:${a.color}">
     <img src="${esc(a.icon)}" alt="" width="72" height="72"><div class="app-body"><h3>${esc(a.name)} <span>${esc(a.sub)}</span></h3>
     <p>${esc(a.desc)}</p><ul class="tags">${a.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
-    <div class="links"><a class="btn" href="${esc(a.href)}">${esc(a.cta)}</a>${a.extra ? `<a class="btn btn-ghost" href="${esc(a.extra.href)}">🃏 ${esc(a.extra.label)}</a>` : ''}<button type="button" class="btn btn-ghost" data-show="${r ? r.k : -1}">ดูบนแผนที่</button></div></div></article>`).join('');
-  $('applist').addEventListener('click', e => { const b = e.target.closest('[data-show]'); if (!b) return; const k = +b.dataset.show; if (k < 0) return;
-    pick(k, false); const sc = $('mapscroll'), [x] = pct(M.regs[k].heart); sc.scrollTo({ left: sc.scrollWidth * x / 100 - sc.clientWidth / 2, behavior: 'smooth' }); $('map').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+    <div class="links"><a class="btn" href="${esc(a.href)}">${esc(a.cta)}</a>${a.extra ? `<a class="btn btn-ghost" href="${esc(a.extra.href)}">🃏 ${esc(a.extra.label)}</a>` : ''}</div></div></article>`).join('');
 
   // start on Puna's land; on a phone the wide map starts scrolled to it
   const start = M.regs.find(r => r.app === 'puna');
