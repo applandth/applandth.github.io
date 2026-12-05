@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ผลงาน · Appland.TH</title>
+<meta name="description" content="งานที่ Appland.TH เคยทำ: เว็บฟอร์มตรวจรับงานก่อสร้าง แผนที่สนามกีฬา ระบบดึงข้อมูลคุณภาพอากาศ และโมเดล AI ประเมินราคาคอนโด">
+<meta name="theme-color" content="#1E5BD8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ผลงาน · Appland.TH">
+<meta property="og:description" content="เว็บ แผนที่ ระบบข้อมูล และโมเดล AI ที่ทำให้ลูกค้า งานเรียน และงานวิจัย">
+<meta property="og:url" content="https://applandth.github.io/work/">
+<meta property="og:image" content="https://applandth.github.io/img/cover.png">
+<link rel="canonical" href="https://applandth.github.io/work/">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../"><img src="../img/logo.png" alt="" width="36" height="36">Appland.TH</a>
+    <a class="more" href="../">← แอปทั้งหมด</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="intro">
+    <h1>ผลงาน</h1>
+    <p>งานที่ทำให้ลูกค้า งานเรียน และงานวิจัย ตั้งแต่เว็บใช้งานจริงหน้างาน แผนที่ข้อมูล ไปจนถึงระบบดึงข้อมูลอัตโนมัติและโมเดล AI กดดูของจริงหรือโค้ดได้ทุกชิ้น</p>
+  </div>
+
+  <div class="works">
+    <article class="work">
+      <div><span class="kind">เว็บแอปหน้างาน</span><span class="yr">2569</span><span class="em" aria-hidden="true">🏗️</span></div>
+      <div>
+        <h3>ใบตรวจรับงานก่อสร้าง อาคาร B</h3>
+        <p>เปลี่ยนแบบฟอร์มตรวจรับงานจากกระดาษเป็นหน้าเว็บที่กรอกบนมือถือหรือแท็บเล็ตได้ระหว่างเดินตรวจหน้างาน แล้วพิมพ์ออกมาเป็นเอกสารตามแบบเดิม</p>
+        <ul class="tags"><li>HTML</li><li>ใช้บนมือถือ</li><li>พิมพ์เป็นเอกสาร</li></ul>
+        <div class="links"><a class="btn" href="../crystal-house-inspection/">เปิดดูหน้าเว็บ</a></div>
+      </div>
+    </article>
+
+    <article class="work">
+      <div><span class="kind">แผนที่ข้อมูล</span><span class="yr">2569</span><span class="em" aria-hidden="true">🗺️</span></div>
+      <div>
+        <h3>แผนที่กีฬา ลาดกระบัง</h3>
+        <p>แผนที่สนามกีฬา ยิม และบริการเสริม 1,096 แห่ง รอบที่ดิน 14 ไร่ ใช้ประกอบการตัดสินใจลงทุน</p>
+        <ul class="pts">
+          <li>ภาพดาวเทียม ขอบเขตที่ดิน และวงรัศมี 3–20 กม.</li>
+          <li>กรองตามกีฬา ประเภทสถานที่ การคิดเงิน และระยะทาง</li>
+          <li>วางหมุดวัดระยะ และเปิดต่อใน Google Maps</li>
+        </ul>
+        <ul class="tags"><li>Leaflet</li><li>ภาพดาวเทียม Esri</li><li>OpenStreetMap</li></ul>
+        <div class="links"><a class="btn" href="../sportcenter/">เปิดแผนที่</a><a class="btn btn-ghost" href="https://github.com/applandth/sportcenter">ดูโค้ด</a></div>
+      </div>
+    </article>
+
+    <article class="work">
+      <div><span class="kind">AI / งานวิจัย</span><span class="yr">2568</span><span class="em" aria-hidden="true">🏢</span></div>
+      <div>
+        <h3>ประเมินราคาคอนโดด้วย Deep Learning</h3>
+        <p>โมเดลประเมินราคาห้องชุดในกรุงเทพฯ ที่ดูทั้งข้อมูลห้อง ทำเล และภาพถ่ายดาวเทียมรอบโครงการ</p>
+        <ul class="pts">
+          <li>สอน EfficientNetB0 ให้อ่านลักษณะเมืองจากภาพดาวเทียม คู่กับความหนาแน่นสถานที่ 14 ประเภท</li>
+          <li>รวมกับข้อมูลตารางและพิกัด แล้วทำนายราคาด้วย LightGBM</li>
+          <li>มีหน้าเว็บ Flask ให้ลองประเมินราคา</li>
+        </ul>
+        <ul class="tags"><li>Python</li><li>TensorFlow</li><li>LightGBM</li><li>Flask</li></ul>
+        <div class="links"><a class="btn" href="https://github.com/applandth/Deep-learning-for-condominium-price-prediction-using-heterogeneous-analysis">ดูโปรเจกต์</a></div>
+      </div>
+    </article>
+
+    <article class="work">
+      <div><span class="kind">Data pipeline</span><span class="yr">2568</span><span class="em" aria-hidden="true">🌫️</span></div>
+      <div>
+        <h3>ระบบดึงข้อมูลคุณภาพอากาศรายชั่วโมง</h3>
+        <p>ดึงค่า AQI อุณหภูมิ ความชื้น ลม จาก AirVisual API ทุกชั่วโมงโดยอัตโนมัติ ตรวจค่าที่ผิดปกติ เก็บลงฐานข้อมูล แล้วทำแดชบอร์ด</p>
+        <ul class="tags"><li>Apache Airflow</li><li>PostgreSQL</li><li>dbt</li><li>Metabase</li><li>Docker</li></ul>
+        <div class="links"><a class="btn" href="https://github.com/applandth/AQI_Capstone_DPU">ดูโปรเจกต์</a></div>
+      </div>
+    </article>
+
+    <article class="work">
+      <div><span class="kind">Data pipeline</span><span class="yr">2568</span><span class="em" aria-hidden="true">🔁</span></div>
+      <div>
+        <h3>Modern Data Pipelines</h3>
+        <p>ชุดฝึกสร้างท่อข้อมูล: ดึงข้อมูลสภาพอากาศ ตั้งงานอัตโนมัติด้วย Airflow และตรวจคุณภาพข้อมูลก่อนนำไปใช้</p>
+        <ul class="tags"><li>Python</li><li>Airflow</li><li>Great Expectations</li><li>Docker</li></ul>
+        <div class="links"><a class="btn" href="https://github.com/applandth/dpu-modern-data-pipelines">ดูโค้ด</a></div>
+      </div>
+    </article>
+  </div>
+
+  <section class="band" style="margin-top:48px" aria-labelledby="h-ask">
+    <div>
+      <h2 id="h-ask">อยากได้แอปหรือเว็บแบบนี้?</h2>
+      <p>ทักมาเล่าไอเดียได้ที่เพจ Appland.TH</p>
+    </div>
+    <a class="btn btn-light" href="https://www.facebook.com/appland.th">ทักเพจ Appland.TH</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="../"><img src="../img/logo.png" alt="" width="28" height="28">Appland.TH</a>
+    <span>เพจ Facebook <a href="https://www.facebook.com/appland.th">Appland.TH</a> · <a href="https://github.com/applandth">GitHub</a> · © 2026 Appland.TH</span>
+  </div>
+</footer>
+</body>
+</html>
