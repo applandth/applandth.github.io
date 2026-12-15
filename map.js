@@ -15,8 +15,8 @@
       desc: 'ดูหนังและคลิปจาก Netflix YouTube Disney+ Prime Video แล้วได้เสียงพากย์ไทยจาก AI ที่รันบนคอมของคุณเอง', tags: ['Windows 10/11', 'ทดลองใช้'] },
     opentool: { name: 'OpenTool', sub: 'เครื่องมือทำงานออนไลน์', icon: 'img/opentool.png', color: '#C9603F', href: 'opentool/', cta: 'เปิด OpenTool',
       desc: 'สร้าง QR Code ใส่โลโก้ รวมและแปลง PDF ใส่ลายน้ำเอกสาร และกระดาษโน้ตพิมพ์ได้ ทำงานในเบราว์เซอร์ ไม่ต้องสมัคร', tags: ['เว็บ', 'ไม่เก็บข้อมูล'] },
-    mongfa: { name: 'Mongfa', sub: 'มองโลกจากเครื่องบิน', icon: 'img/mongfa.png', color: '#1fb8f0', dark: true, building: true, href: 'https://www.facebook.com/appland.th', cta: 'ติดตามความคืบหน้า',
-      desc: 'นั่งริมหน้าต่างแล้วรู้ว่ากำลังบินผ่านเมืองไหน ภูเขาอะไร ดูดาว ดาวเทียม ลม และเมฆตามความสูงเครื่องบิน ใช้ได้แม้ไม่มีเน็ต', tags: ['Android', 'ใช้ออฟไลน์ได้', '🏗️ กำลังสร้าง'] },
+    mongfa: { name: 'Mongfa', sub: 'มองโลกจากเครื่องบิน', icon: 'img/mongfa.png', color: '#1fb8f0', dark: true, href: 'mongfa/', cta: 'ดู Mongfa', extra: { label: 'ลองบนเว็บ', href: 'mongfa/app/', icon: '✈️' },
+      desc: 'นั่งริมหน้าต่างแล้วรู้ว่ากำลังบินผ่านเมืองไหน ภูเขาอะไร ดูดาว ดาวเทียม ลม และเมฆตามความสูงเครื่องบิน ใช้ได้แม้ไม่มีเน็ต', tags: ['Android', 'เว็บ', 'ใช้ออฟไลน์ได้', 'ทดลองใช้'] },
   };
   // biome → land name; app → which land it rules (set in LAND_OF below once the regions are known)
   const BIOME_NAME = { paddy: 'ทุ่งนาต้นน้ำ', meadow: 'ทุ่งดอกไม้', hills: 'เนินเขาหมู่บ้าน', mountain: 'เทือกเขาหิน', forest: 'ป่าใหญ่', savanna: 'ทุ่งหญ้าสะวันนา',
