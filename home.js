@@ -29,8 +29,8 @@
     document.querySelectorAll('.flag').forEach(f => f.setAttribute('aria-pressed', +f.dataset.k === k));
     const info = $('info');
     if (a) info.innerHTML = `<div class="info-in" style="--c:${a.color}"><img src="${esc(a.icon)}" alt="" width="72" height="72"><div>
-      <p class="land">🚩 ${esc(r.name)}</p><h2>${esc(a.name)} <span>${esc(a.sub)}</span></h2><p>${esc(a.desc)}</p>
-      <ul class="tags">${a.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul><div class="links"><a class="btn" href="${esc(a.href)}">${esc(a.cta)}</a>${a.extra ? `<a class="btn btn-ghost" href="${esc(a.extra.href)}">🃏 ${esc(a.extra.label)}</a>` : ''}</div></div></div>`;
+      <p class="land">${a.building ? '🏗️' : '🚩'} ${esc(r.name)}</p><h2>${esc(a.name)} <span>${esc(a.sub)}</span></h2><p>${esc(a.desc)}</p>
+      <ul class="tags">${a.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul><div class="links"><a class="btn${a.dark ? ' btn-dark' : ''}" href="${esc(a.href)}">${esc(a.cta)}</a>${a.extra ? `<a class="btn btn-ghost" href="${esc(a.extra.href)}">🃏 ${esc(a.extra.label)}</a>` : ''}</div></div></div>`;
     else if (r.app === 'soon') info.innerHTML = `<div class="info-in soonbox"><div class="fog" aria-hidden="true">?</div><div>
       <p class="land">🏗️ ${esc(r.name)}</p><h2>เมืองใหม่ <span>กำลังสร้าง</span></h2><p>ยังบอกไม่ได้ว่าคืออะไร 🤫 ติดตามความคืบหน้าได้ที่เพจ Appland.TH</p>
       <a class="btn" href="https://www.facebook.com/appland.th">ติดตามเพจ</a></div></div>`;
@@ -52,7 +52,7 @@
   $('applist').innerHTML = list.map(({ a }) => `<article class="app" style="--c:${a.color}">
     <img src="${esc(a.icon)}" alt="" width="72" height="72"><div class="app-body"><h3>${esc(a.name)} <span>${esc(a.sub)}</span></h3>
     <p>${esc(a.desc)}</p><ul class="tags">${a.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
-    <div class="links"><a class="btn" href="${esc(a.href)}">${esc(a.cta)}</a>${a.extra ? `<a class="btn btn-ghost" href="${esc(a.extra.href)}">🃏 ${esc(a.extra.label)}</a>` : ''}</div></div></article>`).join('');
+    <div class="links"><a class="btn${a.dark ? ' btn-dark' : ''}" href="${esc(a.href)}">${esc(a.cta)}</a>${a.extra ? `<a class="btn btn-ghost" href="${esc(a.extra.href)}">🃏 ${esc(a.extra.label)}</a>` : ''}</div></div></article>`).join('');
 
   // start on Puna's land; on a phone the wide map starts scrolled to it
   const start = M.regs.find(r => r.app === 'puna');
