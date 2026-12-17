@@ -8,15 +8,15 @@
   // ---------- the lands (land index = region order from the generator; biome = its scenery) ----------
   const APPS = {
     puna: { name: 'Puna', sub: 'แอปสร้างนิสัย', icon: 'img/puna.png', color: '#2F7D5B', href: 'puna/', cta: 'ดูและดาวน์โหลด Puna',
-      desc: 'สร้างนิสัยดี จัดตารางงาน ดูแลสุขภาพ และออกกำลังกายตามหุ่น 3 มิติ มีวิดเจ็ต 8 แบบ ข้อมูลอยู่ในเครื่องคุณ', tags: ['Android', 'ฟรี ไม่มีโฆษณา', '10 ภาษา'] },
+      desc: 'สร้างนิสัยดี จัดตารางงาน ดูแลสุขภาพ ทำ IF และออกกำลังกายตามหุ่น 3 มิติ มีธีมกว่า 50 แบบ และวิดเจ็ต 9 แบบที่เปลี่ยนหน้าตาตามธีม', tags: ['Android', 'ฟรี ไม่มีโฆษณา', '10 ภาษา'] },
     pokker: { name: 'Pokker', sub: 'เกมการ์ดปาร์ตี้', icon: 'img/pokker.png', color: '#E8336F', href: 'pokker/', cta: 'เล่น Pokker', extra: { label: 'Pokker Card Encoder', href: 'pokker/play/encoder.html' },
-      desc: 'เกมการ์ดเล่นกับเพื่อน 1,600+ การ์ด 32 หมวด ตั้งระดับความท้าทายได้ เล่นในเว็บหรือลงแอปก็ได้', tags: ['เว็บ', 'Android', 'ฟรี'] },
+      desc: 'เกมการ์ดเล่นกับเพื่อน 1,700+ การ์ด 35 หมวด ธีม 12 แบบ มีโหมดครอบครัว สรุปรางวัลตอนจบเกม และการ์ดเทศกาล เล่นในเว็บหรือลงแอปก็ได้', tags: ['เว็บ', 'Android', 'ฟรี', '8 ภาษา'] },
     dubthai: { name: 'DubThai', sub: 'พากย์ไทยด้วย AI', icon: 'img/dubthai.png', color: '#4F5BF0', href: 'https://github.com/applandth/dubthai', cta: 'ดูวิธีติดตั้ง DubThai',
       desc: 'ดูหนังและคลิปจาก Netflix YouTube Disney+ Prime Video แล้วได้เสียงพากย์ไทยจาก AI ที่รันบนคอมของคุณเอง', tags: ['Windows 10/11', 'ทดลองใช้'] },
     opentool: { name: 'OpenTool', sub: 'เครื่องมือทำงานออนไลน์', icon: 'img/opentool.png', color: '#C9603F', href: 'opentool/', cta: 'เปิด OpenTool',
       desc: 'สร้าง QR Code ใส่โลโก้ รวมและแปลง PDF ใส่ลายน้ำเอกสาร และกระดาษโน้ตพิมพ์ได้ ทำงานในเบราว์เซอร์ ไม่ต้องสมัคร', tags: ['เว็บ', 'ไม่เก็บข้อมูล'] },
     mongfa: { name: 'Mongfa', sub: 'มองโลกจากเครื่องบิน', icon: 'img/mongfa.png', color: '#1fb8f0', dark: true, href: 'mongfa/', cta: 'ดู Mongfa', extra: { label: 'ลองบนเว็บ', href: 'mongfa/app/', icon: '✈️' },
-      desc: 'นั่งริมหน้าต่างแล้วรู้ว่ากำลังบินผ่านเมืองไหน ภูเขาอะไร ดูดาว ดาวเทียม ลม และเมฆตามความสูงเครื่องบิน ใช้ได้แม้ไม่มีเน็ต', tags: ['Android', 'เว็บ', 'ใช้ออฟไลน์ได้', 'ทดลองใช้'] },
+      desc: 'นั่งริมหน้าต่างแล้วรู้ว่ากำลังบินผ่านเมืองไหน ภูเขาอะไร ใส่เลขเที่ยวบินของคุณได้ ดูดาว ดาวเทียม ลม และเมฆ โหลดไว้ก่อนแล้วใช้ต่อได้แม้ไม่มีเน็ต', tags: ['Android', 'เว็บ', 'ใช้ออฟไลน์ได้', 'ทดลองใช้'] },
   };
   // biome → land name; app → which land it rules (set in LAND_OF below once the regions are known)
   const BIOME_NAME = { paddy: 'ทุ่งนาต้นน้ำ', meadow: 'ทุ่งดอกไม้', hills: 'เนินเขาหมู่บ้าน', mountain: 'เทือกเขาหิน', forest: 'ป่าใหญ่', savanna: 'ทุ่งหญ้าสะวันนา',
