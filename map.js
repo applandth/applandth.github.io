@@ -8,7 +8,7 @@
   // ---------- the lands (land index = region order from the generator; biome = its scenery) ----------
   const APPS = {
     puna: { name: 'Puna', sub: 'แอปสร้างนิสัย', icon: 'img/puna.png', color: '#2453D4', href: 'puna/', cta: 'ดูและดาวน์โหลด Puna',
-      desc: 'สร้างนิสัยดี จัดตารางงาน ดูแลสุขภาพ ทำ IF และออกกำลังกายตามหุ่น 3 มิติ มีธีมกว่า 50 แบบ วิดเจ็ต 9 แบบที่เปลี่ยนหน้าตาตามธีม และไอคอนแอปเลือกได้ 6 แบบ', tags: ['Android', 'ฟรี ไม่มีโฆษณา', '10 ภาษา'] },
+      desc: 'สร้างนิสัยดี จัดตารางงาน ดูแลสุขภาพ ทำ IF และออกกำลังกายตามหุ่น 3 มิติ มีธีมกว่า 50 แบบ วิดเจ็ต 13 แบบ (ใหม่: จับเวลาโฟกัส น้ำหนัก + การนอน อารมณ์ ภารกิจ) และไอคอนแอปเลือกได้ 6 แบบ', tags: ['Android', 'ฟรี ไม่มีโฆษณา', '10 ภาษา'] },
     pokker: { name: 'Pokker', sub: 'เกมการ์ดปาร์ตี้', icon: 'img/pokker.png', color: '#E8336F', href: 'pokker/', cta: 'เล่น Pokker', extra: { label: 'Pokker Card Encoder', href: 'pokker/play/encoder.html' },
       desc: 'เกมการ์ดเล่นกับเพื่อน 1,700+ การ์ด 35 หมวด ธีม 12 แบบ มีโหมดครอบครัว สรุปรางวัลตอนจบเกม และการ์ดเทศกาล เล่นในเว็บหรือลงแอปก็ได้', tags: ['เว็บ', 'Android', 'ฟรี', '8 ภาษา'] },
     dubthai: { name: 'DubThai', sub: 'พากย์ไทยด้วย AI', icon: 'img/dubthai.png', color: '#4F5BF0', href: 'https://github.com/applandth/dubthai', cta: 'ดูวิธีติดตั้ง DubThai',
