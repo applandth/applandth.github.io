@@ -7,15 +7,15 @@
 
   // ---------- the lands (land index = region order from the generator; biome = its scenery) ----------
   const APPS = {
-    puna: { name: 'Puna', sub: 'แอปสร้างนิสัย', icon: 'img/puna.png', color: '#2453D4', href: 'puna/', cta: 'ดูและดาวน์โหลด Puna',
+    puna: { name: 'Puna', sub: 'แอปสร้างนิสัย', icon: 'img/puna.png', color: '#2453D4', href: 'puna/', go: 'ไปหน้า Puna', alt: [{ label: 'ดาวน์โหลด', href: 'puna/#download' }],
       desc: 'สร้างนิสัยดี จัดตารางงาน ดูแลสุขภาพ ทำ IF และออกกำลังกายตามหุ่น 3 มิติ มีธีมกว่า 50 แบบ วิดเจ็ต 13 แบบ (ใหม่: จับเวลาโฟกัส น้ำหนัก + การนอน อารมณ์ ภารกิจ) และไอคอนแอปเลือกได้ 6 แบบ', tags: ['Android', 'ฟรี ไม่มีโฆษณา', '10 ภาษา'] },
-    pokker: { name: 'Pokker', sub: 'เกมการ์ดปาร์ตี้', icon: 'img/pokker.png', color: '#E8336F', href: 'pokker/', cta: 'เล่น Pokker', extra: { label: 'Pokker Card Encoder', href: 'pokker/play/encoder.html' },
+    pokker: { name: 'Pokker', sub: 'เกมการ์ดปาร์ตี้', icon: 'img/pokker.png', color: '#E8336F', href: 'pokker/', go: 'ไปหน้า Pokker', alt: [{ label: 'เล่นบนเว็บเลย', href: 'pokker/play/' }, { label: 'สร้างการ์ดเอง', href: 'pokker/play/encoder.html' }],
       desc: 'เกมการ์ดเล่นกับเพื่อน 1,700+ การ์ด 35 หมวด ธีม 12 แบบ มีโหมดครอบครัว สรุปรางวัลตอนจบเกม และการ์ดเทศกาล เล่นในเว็บหรือลงแอปก็ได้', tags: ['เว็บ', 'Android', 'ฟรี', '8 ภาษา'] },
-    dubthai: { name: 'DubThai', sub: 'พากย์ไทยด้วย AI', icon: 'img/dubthai.png', color: '#4F5BF0', href: 'https://github.com/applandth/dubthai', cta: 'ดูวิธีติดตั้ง DubThai',
+    dubthai: { name: 'DubThai', sub: 'พากย์ไทยด้วย AI', icon: 'img/dubthai.png', color: '#4F5BF0', href: 'https://github.com/applandth/dubthai', go: 'ไปหน้า DubThai บน GitHub', ext: true,
       desc: 'ดูหนังและคลิปจาก Netflix YouTube Disney+ Prime Video แล้วได้เสียงพากย์ไทยจาก AI ที่รันบนคอมของคุณเอง', tags: ['Windows 10/11', 'ทดลองใช้'] },
-    opentool: { name: 'OpenTool', sub: 'เครื่องมือทำงานออนไลน์', icon: 'img/opentool.png', color: '#C9603F', href: 'opentool/', cta: 'เปิด OpenTool',
+    opentool: { name: 'OpenTool', sub: 'เครื่องมือทำงานออนไลน์', icon: 'img/opentool.png', color: '#C9603F', href: 'opentool/', go: 'ไปหน้า OpenTool',
       desc: 'สร้าง QR Code ใส่โลโก้ รวมและแปลง PDF ใส่ลายน้ำเอกสาร และกระดาษโน้ตพิมพ์ได้ ทำงานในเบราว์เซอร์ ไม่ต้องสมัคร', tags: ['เว็บ', 'ไม่เก็บข้อมูล'] },
-    mongfa: { name: 'Mongfa', sub: 'มองโลกจากเครื่องบิน', icon: 'img/mongfa.png', color: '#1fb8f0', dark: true, href: 'mongfa/', cta: 'ดู Mongfa', extra: { label: 'ลองบนเว็บ', href: 'mongfa/app/', icon: '✈️' },
+    mongfa: { name: 'Mongfa', sub: 'มองโลกจากเครื่องบิน', icon: 'img/mongfa.png', color: '#1fb8f0', href: 'mongfa/', go: 'ไปหน้า Mongfa', alt: [{ label: 'ลองบนเว็บเลย', href: 'mongfa/app/' }],
       desc: 'นั่งริมหน้าต่างแล้วรู้ว่ากำลังบินผ่านเมืองไหน ภูเขาอะไร ใส่เลขเที่ยวบินของคุณได้ ดูดาว ดาวเทียม ลม และเมฆ โหลดไว้ก่อนแล้วใช้ต่อได้แม้ไม่มีเน็ต และประหยัดแบตตอนพับแอป', tags: ['Android', 'เว็บ', 'ใช้ออฟไลน์ได้', 'ทดลองใช้'] },
   };
   // biome → land name; app → which land it rules (set in LAND_OF below once the regions are known)

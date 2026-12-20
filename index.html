@@ -4,34 +4,48 @@
 <meta charset="utf-8">
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Appland.TH · ดินแดนของแอป</title>
-<meta name="description" content="Appland.TH ดินแดนของแอป สร้างแอปตามใจเจ้าของแดน หรือตามที่คนขอมา: Puna แอปสร้างนิสัย, Pokker เกมการ์ดปาร์ตี้, DubThai พากย์ไทยด้วย AI, OpenTool เครื่องมือทำงานออนไลน์">
-<meta name="theme-color" content="#1E5BD8">
+<title>Appland.TH · แอปและเครื่องมือที่เราสร้างเอง</title>
+<meta name="description" content="Appland.TH รวมแอปที่สร้างและดูแลเอง: Puna แอปสร้างนิสัย, Pokker เกมการ์ดปาร์ตี้, Mongfa มองโลกจากเครื่องบิน, OpenTool เครื่องมือทำงานออนไลน์ และ DubThai พากย์ไทยด้วย AI">
+<meta name="theme-color" content="#0E1A33">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Appland.TH · ดินแดนของแอป">
-<meta property="og:description" content="สร้างแอปตามใจเจ้าของแดน หรือตามที่คนขอมา">
+<meta property="og:title" content="Appland.TH · แอปและเครื่องมือที่เราสร้างเอง">
+<meta property="og:description" content="แอปสร้างนิสัย เกมการ์ด แอปดูวิวจากเครื่องบิน และเครื่องมือทำงาน สำหรับ Android เว็บ และ Windows">
 <meta property="og:url" content="https://applandth.github.io/">
 <meta property="og:image" content="https://applandth.github.io/img/cover.png">
 <link rel="canonical" href="https://applandth.github.io/">
 <link rel="icon" href="img/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=7">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=8">
 </head>
 <body>
 <header class="mhead">
   <div class="wrap mhead-in">
-    <a class="brand" href="./"><img src="img/logo.png" alt="" width="40" height="40">Appland.TH</a>
+    <a class="brand" href="./"><img src="img/logo.png" alt="" width="36" height="36">Appland.TH</a>
+    <nav class="nav" aria-label="ในหน้านี้"><a href="#apps">แอปทั้งหมด</a><a href="#land">แผนที่ Appland</a><a href="https://www.facebook.com/appland.th">ติดต่อ</a></nav>
   </div>
   <div class="wrap">
-    <h1>ดินแดนของแอป</h1>
-    <p class="lead">สร้างแอปตามใจเจ้าของแดน หรือตามที่คนขอมา ดินแดนไหนมีแอปแล้วจะมีธงปักไว้ ที่เหลือยังว่าง รอแอปใหม่มาปักธง แตะธงหรือดินแดนเพื่อดูรายละเอียด</p>
+    <h1>แอปและเครื่องมือที่เราสร้างและดูแลเอง</h1>
+    <p class="lead">Appland.TH ทำแอปที่ใช้ในชีวิตประจำวัน: ติดตามนิสัยและสุขภาพ เกมการ์ดเล่นกับเพื่อน ดูวิวจากหน้าต่างเครื่องบิน และเครื่องมือจัดการเอกสาร บางแอปทำตามที่ผู้ใช้ขอมา</p>
+    <ul class="facts"><li><b>5</b>แอป</li><li><b>Android · เว็บ · Windows</b>ใช้ได้ทั้งมือถือและคอม</li></ul>
   </div>
 </header>
 
 <main class="wrap">
-  <section class="mapsec" aria-label="แผนที่ดินแดน Appland">
+  <section id="apps" aria-labelledby="h-apps">
+    <div class="sec-head">
+      <h2 id="h-apps">แอปทั้งหมด</h2>
+      <p>กดปุ่มของแต่ละแอปเพื่อไปที่หน้าของแอปนั้น ในหน้าแอปมีรายละเอียด รูปหน้าจอ และวิธีติดตั้ง</p>
+    </div>
+    <div class="apps" id="applist"></div>
+  </section>
+
+  <section id="land" class="mapsec" aria-labelledby="h-land">
+    <div class="sec-head">
+      <h2 id="h-land">แผนที่ Appland</h2>
+      <p>แต่ละแอปมีพื้นที่ของตัวเองบนแผนที่ กดธงหรือพื้นที่เพื่อดูรายละเอียด พื้นที่ที่ยังว่างรอแอปใหม่</p>
+    </div>
     <div class="mapscroll" id="mapscroll">
       <div class="map" id="map">
         <canvas id="mapc" width="320" height="200" aria-hidden="true"></canvas>
@@ -39,17 +53,9 @@
         <div id="flags"></div>
       </div>
     </div>
-    <p class="hint" id="hint">เลื่อนดูแผนที่ได้ ↔</p>
+    <p class="hint" id="hint">เลื่อนแผนที่ไปทางซ้ายหรือขวาได้</p>
     <div class="info" id="info" aria-live="polite"></div>
   </section>
-
-  <section aria-labelledby="h-apps">
-    <div class="sec-head">
-      <h2 id="h-apps">แอปทั้งหมด</h2>
-    </div>
-    <div class="apps" id="applist"></div>
-  </section>
-
 </main>
 
 <footer>
@@ -58,8 +64,8 @@
     <span>เพจ Facebook <a href="https://www.facebook.com/appland.th">Appland.TH</a> · <a href="https://github.com/applandth">GitHub</a> · © <span id="yr">2026</span> Appland.TH</span>
   </div>
 </footer>
-<script src="map.js?v=7"></script>
-<script src="home.js?v=7"></script>
+<script src="map.js?v=8"></script>
+<script src="home.js?v=8"></script>
 <script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
 </body>
 </html>
